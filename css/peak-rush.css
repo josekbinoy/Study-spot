@@ -13,3 +13,11 @@
 .pr-read{margin:6px 0 8px;font-size:12px;color:#444;min-height:18px}
 .pr-leg{display:flex;flex-wrap:wrap;gap:14px;font-size:11px;color:#666}.pr-leg span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
 .pr-leg .peak:before{background:var(--o,#f26a1b)}.pr-leg .busy:before{background:#f9b98a}.pr-leg .quiet:before{background:#5f9d4d}
+
+@media(max-width:520px){
+ .pr-card{padding:12px}
+ .pr-head{align-items:flex-start;gap:8px;flex-wrap:wrap}
+ .pr-head h3{font-size:14px}
+ .pr-leg{gap:8px;font-size:10px}
+ .pr-timeline{overflow-x:auto}
+}
